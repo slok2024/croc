@@ -1,3 +1,6 @@
+<img width="962" height="814" alt="image" src="https://github.com/user-attachments/assets/e8f846b2-679b-4621-8429-70720486bdb7" />
+
+
 croc 是一个基于 Go 语言开发的开源命令行工具，旨在让任意两台计算机之间能够安全、便捷地传输文件或文件夹。
 
 以下是该项目的核心特点：
